@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated experiment outputs
+out/
+outimg/
+downscaled/
+dimmed/
+lightened/
+brightness_*/
+downscale_*/
+
+# Local/editor files
+.idea/
+.vscode/
+.DS_Store
+
+# Large datasets should not be committed here
+data/
+dataset/
+imagedir/
